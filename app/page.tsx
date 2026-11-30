@@ -370,7 +370,7 @@ export default function Home() {
                 </p>
 
                 <h1 className="hero-title text-4xl sm:text-5xl md:text-6xl lg:text-[3.8rem] font-extrabold tracking-tight mb-4 text-white leading-[1.05]">
-                  Karachi Call Girls & Escorts in DHA, Clifton & Bahria Town
+                  Escorts in Karachi | 0310-444-1188
                 </h1>
 
                 <p className="hero-title text-sm sm:text-base md:text-lg font-medium text-yellow-300/95 tracking-wide mb-6">
