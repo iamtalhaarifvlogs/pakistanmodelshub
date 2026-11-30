@@ -378,8 +378,7 @@ export default function Home() {
                 </p>
 
                 <p className="hero-title text-sm md:text-base text-gray-200/90 max-w-xl mb-8 font-light leading-relaxed">
-                  Verified Karachi call girls and high-class escorts available 24/7 across DHA,
-                  Clifton, PECHS and 17 luxury hotels — discreet, polished, on demand.
+                  Verified Karachi call girls and vip escorts available 24/7 across DHA, Clifton, PECHS and 17 luxury hotels — discreet, polished, on demand.
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-3 sm:items-center">
