@@ -374,7 +374,7 @@ export default function Home() {
                 </h1>
 
                 <p className="hero-title text-sm sm:text-base md:text-lg font-medium text-yellow-300/95 tracking-wide mb-6">
-                  Verified Profiles • VIP Service • 24/7 Discreet Outcall
+                  Premium Karachi escorts • VIP call girls • 24/7 Discreet Outcall
                 </p>
 
                 <p className="hero-title text-sm md:text-base text-gray-200/90 max-w-xl mb-8 font-light leading-relaxed">
