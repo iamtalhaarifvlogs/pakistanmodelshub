@@ -273,7 +273,7 @@ export default function DhaEscortsPage() {
               { name: "Bahria Town Escorts", href: "/escorts-in-bahria-town-karachi" },
               { name: "PECHS Escorts", href: "/escorts-in-pechs-karachi" },
               { name: "Sea View Escorts", href: "/escorts-in-sea-view-karachi" },
-              { name: "All Models", href: "/models" },
+              { name: "All Models", href: "https://pkgirlshub.vercel.app" },{ name: "Premium DHA models", href: "https://pkgirlshub.vercel.app" },
             ].map((item) => (
               <Link key={item.name} href={item.href} className="px-5 py-2.5 rounded-full bg-zinc-800 border border-zinc-700 text-gray-300 hover:border-yellow-500/50 hover:text-yellow-400 text-sm transition-all">
                 {item.name}
